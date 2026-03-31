@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="card saldo-card">
+    <h3>Saldo disponible</h3>
+    <h1 id="saldo">$0</h1>
+  </div>
+
+  <div class="card">
+    <input id="monto" placeholder="Monto">
+    <input id="categoria" placeholder="Categoría">
+    <input id="desc" placeholder="Descripción">
+    <button onclick="guardar()">Agregar</button>
+  </div>
+
+  <div class="card">
+    <canvas id="grafica"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>Movimientos</h3>
+    <ul id="lista"></ul>
+    <button onclick="limpiarTodo()">🧹 Borrar todo</button>
+  </div>
+
+</div>
+
+<button class="fab" onclick="guardar()">＋</button>
+
+<script src="app.js"></script>
+</body>
+</html>
